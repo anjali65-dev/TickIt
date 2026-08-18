@@ -10,6 +10,11 @@ TickIt is a simple full stack To-Do application built using React for front-end 
 
 This application uses SQLite for data storage.
 
+## Live Demo
+
+- Front-end: [TickIt-Frontend](https://tickit-frontend.onrender.com)
+- Back-end API: [TickIt](https://tickit-z4bc.onrender.com)
+
 ## Technologies Used
 ### Front-End
   - React
